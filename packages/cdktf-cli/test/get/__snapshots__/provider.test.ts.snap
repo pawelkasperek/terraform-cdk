@@ -10,7 +10,7 @@ Object {
   },
   "dependencies": Object {
     "cdktf": "999.999.999",
-    "constructs": "3.3.75",
+    "constructs": "10.0.5",
   },
   "dependencyClosure": Object {
     "cdktf": Object {
@@ -371180,7 +371180,7 @@ Object {
   },
   "dependencies": Object {
     "cdktf": "999.999.999",
-    "constructs": "3.3.75",
+    "constructs": "10.0.5",
   },
   "dependencyClosure": Object {
     "cdktf": Object {
@@ -379246,7 +379246,7 @@ Object {
   },
   "dependencies": Object {
     "cdktf": "999.999.999",
-    "constructs": "3.3.75",
+    "constructs": "10.0.5",
   },
   "dependencyClosure": Object {
     "cdktf": Object {
