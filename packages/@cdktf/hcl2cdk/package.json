@@ -39,7 +39,7 @@
     "jsii-rosetta": "^1.30.0",
     "prettier": "^2.3.1",
     "reserved-words": "^0.1.2",
-    "zod": "^1.11.7"
+    "zod": "^4.3.6"
   },
   "devDependencies": {
     "@types/glob": "^7.1.4",
